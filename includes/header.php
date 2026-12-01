@@ -36,7 +36,7 @@
     <link rel="canonical" href="<?= htmlspecialchars($url_canonica, ENT_QUOTES, 'UTF-8') ?>" />
 
     <!-- Favicon -->
-    <link href="img/icons/favicon_io/favicon.ico" rel="icon">
+    <link href="img/icons/favicon_io - navidad/favicon.ico" rel="icon">
 
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -96,7 +96,7 @@
     <div class="container-fluid p-0 mt-5">
         <nav class="navbar navbar-expand-lg navbar-dark px-lg-5">
             <a href="index.php" class="navbar-brand ms-4 ms-lg-0">
-                <img src="img/logos/logo_CasaAlpina.webp" alt="logo CasaAlpina"
+                <img src="img/logos/logo_CasaAlpina-nav.webp" alt="logo CasaAlpina"
                     style="width: 110px;margin-left: 20%;">
                 <h1 class="mb-0 text-white">CasaAlpina</h1>
             </a>
