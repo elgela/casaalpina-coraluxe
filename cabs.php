@@ -486,7 +486,7 @@
                             </div>
                             <picture>
                                 <!-- Imagen para moviles -->
-                                <source srcset="img/cabs/cab3/cab3_frontal-movil.webp" media="(max-width: 768px)"
+                                <source srcset="img/cabs/cab3/cab3_frontal.webp" media="(max-width: 768px)"
                                     class="img-thumbnail" data-bs-toggle="modal"
                                     data-bs-target="#carouselModalCab3">
                                 <!-- Imagen para tablets -->
