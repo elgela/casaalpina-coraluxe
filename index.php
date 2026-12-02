@@ -172,6 +172,22 @@
                         </div>
                     </div>
                 </div>
+                <div class="carousel-item">
+                    <picture>
+                        <source srcset="img/desayunos/IMG_2466-movil.webp" media="(max-width: 768px)"
+                            alt="bandeja con desayuno">
+                        <img class="w-100" src="img/desayunos/IMG_2466.webp" alt="bandeja con desayuno">
+                    </picture>
+                    <div class="carousel-caption">
+                        <div class="row h-100 align-items-center justify-content-center">
+                            <div class="col-10 col-md-8">
+                                <h1 class="display-1 text-white animated slideInDown" style="margin-top: 130px;">Desayunos personalizados</h1>
+                                <p class="fs-3 mb-5 animated slideInDown">Seleccioná tus opciones favoritas de nuestro menú y nosotros nos ocupamos del resto</p>
+                                <a href="desayunos.html" class="btn btn-success py-3 px-4 animated slideInDown">Imágenes</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
             <button class="carousel-control-prev" type="button" data-bs-target="#header-carousel" data-bs-slide="prev">
                 <span class="carousel-control-prev-icon" aria-hidden="true"></span>
