@@ -272,8 +272,8 @@
         </div>
     </div>
     <!-- Fact Start -->
-
-
+    <br>
+    <br>
     <!-- Caract Start -->
     <div id="detalles" class="container-fluid bg-light overflow-hidden px-lg-0">
         <div class="container feature px-lg-0">
