@@ -335,7 +335,7 @@
                 <div class="col-lg-4 pe-lg-0 wow fadeIn" data-wow-delay="0.5s" style="min-height: 400px;">
                     <div class="position-relative h-100">
                         <img class="position-absolute img-fluid w-100 h-100" src="img/pileta/IMG_1498.webp"
-                            style="object-fit: cover;" alt="vista piletra y cabaña del solar">
+                            style="object-fit: cover;" alt="vista pileta y cabaña del solar">
                     </div>
                 </div>
             </div>
