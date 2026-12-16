@@ -20,7 +20,7 @@
     <meta content="Cuatro cabañas totalmente equipadas, independientes y de reciente construcción" name="description">
 
     <!-- Etiqueta canónica -->
-    <link rel="canonical" href="https://casaalpina.turesponsive.com.ar/" />
+    <link rel="canonical" href="https://casaalpina.com.ar/" />
 
     <!-- Favicon -->
     <link href="img/icons/favicon_io - navidad/favicon.ico" rel="icon">
@@ -266,7 +266,7 @@
                         <i class="fa-solid fa-person-walking-luggage text-white"></i>
                     </div>
                     <h1 class="display-5 text-white counter" data-target="27648">0</h1>
-                    <h5 class="text-white mb-0">Huespedes</h5>
+                    <h5 class="text-white mb-0">Huéspedes</h5>
                 </div>
             </div>
         </div>
@@ -393,24 +393,24 @@
 
 
     <!-- Modal al cargar pagina -->
-    <div class="modal fade" id="welcomeModal" data-bs-backdrop="true" tabindex="-1" aria-hidden="true">
+    <!-- <div class="modal fade" id="welcomeModal" data-bs-backdrop="true" tabindex="-1" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered modal-lg">
             <div class="modal-content">
-                <!-- <div class="modal-header">
+                <div class="modal-header">
                     <h5 class="modal-title">Bienvenido</h5>
-                </div> -->
-                <div class="modal-body">
-                    <!-- <p>Gracias por visitar nuestra página.</p> -->
-                    <img src="img/promos/clientesVIP.webp" class="w-100" alt="clientes VIP promocion">
-                    <!-- <button type="button" class="btn-close position-absolute top-0 end-0 text-white" title="Cerrar"
-                        data-bs-dismiss="modal" aria-label="Cerrar"></button> -->
                 </div>
-                <!-- <div class="modal-footer">
+                <div class="modal-body">
+                    <p>Gracias por visitar nuestra página.</p>
+                    <img src="img/promos/clientesVIP.webp" class="w-100" alt="clientes VIP promocion">
+                    <button type="button" class="btn-close position-absolute top-0 end-0 text-white" title="Cerrar"
+                        data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-footer">
                     <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Aceptar</button>
-                </div> -->
+                </div>
             </div>
         </div>
-    </div>
+    </div> -->
 
     <!-- Footer Start -->
     <div class="container-fluid bg-dark text-light footer pt-5 wow fadeIn" data-wow-delay="0.1s">
